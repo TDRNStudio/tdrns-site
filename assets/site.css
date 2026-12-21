@@ -1,5 +1,5 @@
 @font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{color-scheme:light dark;--bg:#f4f1ea;--ink:#14171c;--muted:#5b606a;--line:#d9d4c7;--accent:#d93f1d;--on-accent:#fff;--dark:#14171c;--sky:#5cc4f7;--blue:#1463ec;--red:#d93f1d;--plum:#2c1458;--gutter:max(1rem,5vw,calc((100vw - 77rem)/2))}
+:root{color-scheme:light dark;--bg:#f4f1ea;--ink:#14171c;--muted:#5b606a;--line:#d9d4c7;--accent:#d93f1d;--on-accent:#fff;--dark:#14171c;--sky:#5cc4f7;--blue:#1463ec;--red:#d43c1b;--plum:#2c1458;--gutter:max(1rem,5vw,calc((100vw - 77rem)/2))}
 @media(prefers-color-scheme:dark){:root{--bg:#0e1116;--ink:#f1eee6;--muted:#9aa0ab;--line:#262b33;--accent:#ff6a45;--on-accent:#14171c}}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:24px}
@@ -16,8 +16,8 @@ a:hover{text-decoration-thickness:2px}
 .band{padding:clamp(2.5rem,6vw,5rem) var(--gutter)}
 .lead{font-size:clamp(1.15rem,2.2vw,1.5rem);line-height:1.4;max-width:36ch}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.skip{position:absolute;left:-99rem}
-.skip:focus{left:1rem;top:1rem;z-index:2;background:var(--bg);color:var(--ink);padding:.75rem 1rem}
+.skip{position:absolute;left:-99rem;padding:.75rem 1rem}
+.skip:focus{left:1rem;top:1rem;z-index:2;background:var(--bg);color:var(--ink)}
 
 .top,footer,.hero{background:var(--dark);color:#fff}
 .top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;padding-block:.75rem}
@@ -65,6 +65,7 @@ time{color:var(--muted)}
 .product{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:center}
 .status{margin:.6rem 0 1.25rem;font-weight:650}
 .facts{margin-top:1.25rem}
+.next{display:inline-flex;align-items:center;min-height:44px;margin-top:1rem;font-weight:700;text-decoration-thickness:2px}
 .facts li{padding:.7rem 0;border-top:1px solid;border-color:#8888;border-color:color-mix(in srgb,currentColor 28%,transparent)}
 .phones{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
 .phones img{border-radius:1.5rem;box-shadow:0 1.2rem 2.5rem #0b22334d}
