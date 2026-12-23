@@ -22,6 +22,7 @@ const cards = `<svg class="cards" viewBox="0 0 460 236" role="img" aria-label="T
 
 // News: newest first. Copy one entry, change its id, date and text, then run the build.
 const posts = [
+  { id: 'two-more-games', date: '2026-12-23', when: '23 December 2026', title: 'Two more games on the way', body: `<p><b>PaperPlane Odyssey</b> is a calm flying game: one finger, one paper plane and a trail of glowing rings through the forest.</p><p><b>Wayspark</b> follows Vega, a lost astronaut who brings dark planets back to life on the way home.</p><p>Both are coming soon to Android, like Wobble Wood, Zing and KiloFit. Nothing is released yet. When something is, you will read it here.</p>` },
   { id: 'five-words', date: '2026-12-21', when: '21 December 2026', title: 'Five letters, five words', body: `<p>TDRNS now stands for Think, Design, Refine, Navigate, Ship. Each letter is a step we go through with everything we make, in that order.</p><p>The website changed along with it. Games, apps and solutions each have their own page, and this one is where we will post releases and progress.</p>` },
   { id: 'workbench', date: '2026-12-21', when: '21 December 2026', title: 'What we are working on', body: `<p><b>Wobble Wood</b>, our block-building game for Android, is finished enough to test. We are about to try it on real phones.</p><p><b>KiloFit</b>, which compresses photos to an exact size in KB, has its first version built and is being prepared for Google Play.</p><p><b>Zing: Matching Cards</b>, a memory game, is still in development.</p>` },
 ];
@@ -36,23 +37,31 @@ ${word}
 <p class="lead">TDRNS is an independent studio making games, apps and practical software.</p>
 </section>
 <section class="shelves" aria-label="What we make">
-<a class="shelf games" href="/games/"><div><h2>TDRNS Games</h2><p>Small games that are easy to pick up. First in line is Wobble Wood, where you stack blocks until the tower gives in.</p><span class="go">See the games</span></div><img src="/assets/wobble-bridge.webp" width="600" height="1067" alt="Wobble Wood on a phone: a green arch over two teal pillars on a wooden board"></a>
-<a class="shelf apps" href="/apps/"><div><h2>TDRNS Apps</h2><p>Apps that do one job well. KiloFit gets a photo down to the exact size a form asks for.</p><span class="go">See the apps</span></div><img src="/assets/kilofit-icon.webp" width="512" height="512" alt="KiloFit app icon: a photo being pressed down to size"></a>
+<a class="shelf games" href="/games/"><div><h2>TDRNS Games</h2><p>Small games that are easy to pick up. Stack blocks in Wobble Wood, glide through forests in PaperPlane Odyssey, relight planets in Wayspark or find pairs in Zing. All coming soon.</p><span class="go">See the games</span></div><img src="/assets/wobble-bridge.webp" width="600" height="1067" alt="Wobble Wood on a phone: a green arch over two teal pillars on a wooden board"></a>
+<a class="shelf apps" href="/apps/"><div><h2>TDRNS Apps</h2><p>Apps that do one job well. KiloFit gets a photo down to the exact size a form asks for. Coming soon.</p><span class="go">See the apps</span></div><img src="/assets/kilofit-icon.webp" width="512" height="512" alt="KiloFit app icon: a photo being pressed down to size"></a>
 <a class="shelf sol" href="/solutions/"><div><h2>TDRNS Solutions</h2><p>Tools, automations and templates that take repetitive work off your hands.</p><span class="go">See the solutions</span></div><div class="mini" aria-hidden="true"><s>scan (3) final.pdf</s><b>2026-12-09 contract.pdf</b></div></a>
 </section>
 <section class="band latest"><h2>TDRNS News</h2><ul>${posts.slice(0, 3).map(p => `<li><time datetime="${p.date}">${p.when}</time><a href="/news/#${p.id}">${p.title}</a></li>`).join('')}</ul></section>` },
 
-{ path: '/games/', title: 'TDRNS Games', desc: 'Games by TDRNS Studio: Wobble Wood, a block-stacking game, and Zing: Matching Cards, a memory game.', body: `
+{ path: '/games/', title: 'TDRNS Games', desc: 'Games by TDRNS Studio, coming soon to Android: Wobble Wood, PaperPlane Odyssey, Wayspark and Zing: Matching Cards.', body: `
 ${head('TDRNS Games', 'Games you understand in seconds and play at your own pace.', 'sky')}
-<section class="band sky product"><div><h2>Wobble Wood</h2><p class="status">Android, in final testing</p>
+<section class="band sky product"><div><h2>Wobble Wood</h2><p class="status">Coming soon to Android</p>
 <p>How tall can you build before the tower wobbles? Drag wooden blocks onto the board, bridge two pillars, balance a roof on top, and hold it steady to raise the next flag.</p>
 <ul class="facts"><li>Swipe to spin the board and line up the next block</li><li>Turn, tip or fine-tune any piece before you place it</li><li>Plays offline, with no ads, purchases or accounts</li></ul><a class="next" href="/news/#workbench">See how it is coming along</a></div>
 <div class="phones"><img loading="lazy" src="/assets/wobble-castle.webp" width="600" height="1067" alt="A castle of green arches and red roofs in Wobble Wood"><img src="/assets/wobble-star.webp" width="600" height="1067" alt="A celebration after reaching the next level in Wobble Wood"></div></section>
-<section class="band plum product"><div><h2>Zing: Matching Cards</h2><p class="status">In development</p><p>A memory game about finding pairs. Remember where the cards are, chain matches into combos, and play efficiently to earn up to three stars.</p></div>${cards}</section>` },
+<section class="band dusk product"><div><h2>PaperPlane Odyssey</h2><p class="status">Coming soon to Android</p>
+<p>Press, drag and let the plane glide. Follow a winding trail between tall trees, pass through the glowing rings and keep your chain going while the wind picks up.</p>
+<ul class="facts"><li>Twelve forests, from morning mist to a night of falling stars</li><li>Sixteen folded planes, won by flying</li><li>No ads, purchases or accounts</li></ul><a class="next" href="/news/#two-more-games">Read the announcement</a></div>
+<div class="phones"><img loading="lazy" src="/assets/paperplane-afterglow.webp" width="600" height="1067" alt="A paper plane passing through a glowing ring in a forest at dusk in PaperPlane Odyssey"><img loading="lazy" src="/assets/paperplane-northern-lights.webp" width="600" height="1067" alt="A paper plane flying through a dark forest under green northern lights"></div></section>
+<section class="band teal product"><div><h2>Wayspark</h2><p class="status">Coming soon to Android</p>
+<p>Vega is lost, far from home, among planets that have gone dark. Mine crystals, turn them into energy, bring each world back to life and launch for the next one.</p>
+<ul class="facts"><li>Five worlds, from the red dust of Rubra to the floating islands of Fractis</li><li>Move with one finger; the mining laser starts by itself</li><li>Short expeditions, with a story that leads home</li></ul><a class="next" href="/news/#two-more-games">Read the announcement</a></div>
+<div class="phones"><img loading="lazy" src="/assets/wayspark-rubra.webp" width="600" height="1067" alt="Vega at the base on the red planet Rubra, beside the rocket Swift, in Wayspark"><img loading="lazy" src="/assets/wayspark-luma.webp" width="600" height="1067" alt="Vega mining a pink crystal among glowing mushrooms on the planet Luma"></div></section>
+<section class="band plum product"><div><h2>Zing: Matching Cards</h2><p class="status">Coming soon to Android</p><p>A memory game about finding pairs. Remember where the cards are, chain matches into combos, and play efficiently to earn up to three stars.</p></div>${cards}</section>` },
 
-{ path: '/apps/', title: 'TDRNS Apps', desc: 'Apps by TDRNS Studio. KiloFit compresses photos to an exact size in KB, on your phone and offline.', body: `
+{ path: '/apps/', title: 'TDRNS Apps', desc: 'Apps by TDRNS Studio. KiloFit compresses photos to an exact size in KB, on your phone and offline. Coming soon to Android.', body: `
 ${head('TDRNS Apps', 'Apps that do one job and stay out of your way.', 'blue')}
-<section class="band blue product"><div><h2>KiloFit</h2><p class="status">Android, being prepared for Google Play</p>
+<section class="band blue product"><div><h2>KiloFit</h2><p class="status">Coming soon to Android</p>
 <p>Need a photo under 200 KB for a form, or ten photos under 10 MB for an email? Choose the size. KiloFit finds the sharpest result that fits.</p>
 <ul class="facts"><li>Up to 50 photos at once, or a whole set fitted into one total size</li><li>Before and after comparison, down to single pixels</li><li>JPEG, PNG, WebP and HEIC photos</li><li>Photos are compressed on your phone. The app has no internet access</li><li>Free, with no ads and no account</li></ul><a class="next" href="/news/#workbench">See how it is coming along</a></div>
 <img class="icon" src="/assets/kilofit-icon.webp" width="512" height="512" alt="KiloFit app icon: a photo being pressed down to size"></section>` },

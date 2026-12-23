@@ -62,6 +62,8 @@ time{color:var(--muted)}
 .blue{background:var(--blue);color:#fff}
 .red{background:var(--red);color:#fff}
 .plum{background:var(--plum);color:#fff}
+.dusk{background:#ffc78a;color:#2e1a3a}
+.teal{background:#0b4a50;color:#fff}
 .product{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:center}
 .status{margin:.6rem 0 1.25rem;font-weight:650}
 .facts{margin-top:1.25rem}
