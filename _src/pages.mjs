@@ -1,6 +1,7 @@
 // Still to fill in (German law, § 5 DDG, asks for a full name and a serviceable address).
 // Until both are here, the Impressum and privacy pages say the details are being added.
-const legal = { name: '', address: '' };
+// The c/o line and its number must stay: without them letters do not arrive (Impressum-Privatschutz).
+const legal = { name: 'Mihai Ionel Cristian Danaila', address: 'c/o IP-Management #13552<br>Ludwig-Erhard-Str. 18<br>20459 Hamburg<br>Germany' };
 export const legalComplete = Boolean(legal.name && legal.address);
 
 // The wordmark, redrawn as vectors from Logo_B.jpeg. w = letter width, col = its share of the full logo.
